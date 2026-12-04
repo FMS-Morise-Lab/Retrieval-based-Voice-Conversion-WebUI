@@ -18,6 +18,12 @@ $ git lfs --version
 git-lfs/3.0.2 (GitHub; linux amd64; go 1.18.1)
 ```
 
+## リポジトリのクローン
+
+```sh
+git clone https://github.com/FMS-Morise-Lab/Retrieval-based-Voice-Conversion-WebUI.git
+```
+
 ### Python 依存関係のインストール
 
 ```sh
